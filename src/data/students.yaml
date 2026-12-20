@@ -1,6 +1,7 @@
 # Current lab members. `photo` is a filename in public/people/ (optional).
+# `role` decides the section: "PhD Student" or "Master Student".
 - name: "Zhizhen Chen"
-  role: "PhD Student"
+  role: "Master Student"
   photo: "zhizhen.jpeg"
   url: "https://zhizhen-chen.com/"
   interests: ""

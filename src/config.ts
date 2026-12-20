@@ -34,7 +34,8 @@ export const site = {
 // Top navigation. `id` must match the page's active tab; `href` is the path.
 // -------------------------------------------------------------------------
 export const nav = [
-  { id: 'news', href: '/', label: 'News' },
+  { id: 'home', href: '/', label: 'Home' },
+  { id: 'news', href: '/news/', label: 'News' },
   { id: 'members', href: '/members/', label: 'Members' },
   { id: 'publications', href: '/publications/', label: 'Publications' },
   { id: 'talks', href: '/talks/', label: 'Talks' },

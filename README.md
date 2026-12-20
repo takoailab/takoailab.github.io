@@ -61,7 +61,8 @@ one.
 ### 📰 News (`src/data/news.yaml`)
 
 News is **sorted by date automatically** — add new items anywhere. The home page
-shows the 6 most recent.
+shows the 5 most recent (change `limit={5}` in `src/pages/index.astro`), with an
+"All news →" link to the full list at `/news/`.
 
 ```yaml
 - date: May 2025 # "Mon YYYY"
@@ -84,7 +85,9 @@ shows the 6 most recent.
 Three separate files feed the People page:
 
 - **`src/data/students.yaml`** — one entry per student (`name`, `role`, `photo`,
-  `url`, optional `interests`). Photos go in `public/people/`.
+  `url`, optional `interests`). Photos go in `public/people/`. The `role` picks the
+  section: `"PhD Student"` → PhD Students, `"Master Student"` → Master Students
+  (that section only appears when it has someone in it).
 - **`src/data/alumni.yaml`** — text-only, shown in two columns:
   ```yaml
   - name: 'Alum Name'

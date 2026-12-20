@@ -7,6 +7,10 @@ import AlumniList from '../components/AlumniList.astro';
 import { loadData } from '../lib/data';
 
 const students = loadData<any[]>('students');
+// Split by `role` in students.yaml: anything mentioning "master" goes under Master Students.
+const isMasters = (s: any) => /master/i.test(s.role ?? '');
+const phdStudents = students.filter((s) => !isMasters(s));
+const mastersStudents = students.filter(isMasters);
 const alumni = loadData<any[]>('alumni');
 const director = loadData<any[]>('director');
 ---
@@ -46,7 +50,16 @@ const director = loadData<any[]>('director');
   </div>
 
   <h2 class="mb-6 mt-12 text-2xl">PhD Students</h2>
-  <PeopleGrid items={students} />
+  <PeopleGrid items={phdStudents} />
+
+  {
+    mastersStudents.length > 0 && (
+      <>
+        <h2 class="mb-6 mt-12 text-2xl">Master Students</h2>
+        <PeopleGrid items={mastersStudents} />
+      </>
+    )
+  }
 
   <h2 class="mb-6 mt-12 text-2xl">Alumni</h2>
   <AlumniList items={alumni} />

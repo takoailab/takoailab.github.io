@@ -1,0 +1,13 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHeader from '../components/PageHeader.astro';
+import NewsList from '../components/NewsList.astro';
+import { loadNews } from '../lib/data';
+
+const news = loadNews();
+---
+
+<BaseLayout title="News" active="news">
+  <PageHeader title="News" intro="" />
+  <NewsList items={news} />
+</BaseLayout>
