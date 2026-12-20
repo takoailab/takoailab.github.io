@@ -4,6 +4,22 @@
 # to a file in public/). `links` is an extra label -> URL map for anything else.
 # `award` is an optional highlight note shown below the venue
 
+- title: "Learning to Couple: Context-Adaptive Joint Denoising for Diffusion Language Models"
+  authors: "Zilei Shao, Ian Li, Heng Zhao, Kewei Lian, Guy Van den Broeck, Zhe Zeng, Anji Liu"
+  venue: "International Conference on Machine Learning (ICML)"
+  year: 2026
+  url: "https://arxiv.org/pdf/2610.25723"
+  pdf: "https://arxiv.org/pdf/2610.25723"
+  code: ""
+  bibtex: |
+    @article{zhao2026probmoe,
+      title   = {Learning to Couple: Context-Adaptive Joint Denoising for Diffusion Language Models},
+      author  = {Shao, Zilei and Li, Ian and Zhao, Heng and Lian, Kewei and Van den Broeck, Guy and Zeng, Zhe and Liu, Anji},
+      journal = {arXiv preprint arXiv:2610.25723},
+      year    = {2026}
+    }
+
+
 - title: "Entropy-Guided LLM Decoding via Probabilistic Circuits"
   authors: "Zhizhen Chen, Daniel Mingyi Israel, Guy Van den Broeck, Zhe Zeng"
   venue: "UAI 2026 Workshop TPM"
