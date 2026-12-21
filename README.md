@@ -39,6 +39,7 @@ Requires [Node.js](https://nodejs.org) 18+ if editing locally.
 | **Principal Investigator** card            | `src/data/director.yaml`         |
 | **PhD Students**                           | `src/data/students.yaml`         |
 | **Alumni**                                 | `src/data/alumni.yaml`           |
+| **Affiliated Members** (lab pets)          | `src/data/affiliated.yaml`       |
 | **Publications**                           | `src/data/publications.yaml`     |
 | **Talks**                                  | `src/data/talks.yaml`            |
 | **"Joining the Lab" blurb**                | `src/pages/members.astro`        |
@@ -82,7 +83,7 @@ shows the 5 most recent (change `limit={5}` in `src/pages/index.astro`), with an
 
 ### 👥 Members
 
-Three separate files feed the People page:
+Four separate files feed the People page:
 
 - **`src/data/students.yaml`** — one entry per student (`name`, `role`, `photo`,
   `url`, optional `interests`). Photos go in `public/people/`. The `role` picks the
@@ -95,6 +96,8 @@ Three separate files feed the People page:
     now: 'now Researcher at Company' # where they are now (optional)
     url: '' # optional link on the name
   ```
+- **`src/data/affiliated.yaml`** — same fields as `students.yaml`, shown in an
+  "Affiliated Members" section at the end of the page (currently the lab cats).
 - The **"Joining the Lab"** recruiting text is written directly in
   `src/pages/members.astro` (edit the paragraphs inside the `<aside>` block).
 

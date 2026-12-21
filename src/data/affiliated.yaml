@@ -1,0 +1,10 @@
+# Affiliated members, shown at the bottom of the Members page.
+# Same fields as students.yaml; `photo` is a filename in public/people/.
+# `role` is the line shown under the name.
+- name: "Yuzu"
+  role: "Heng's cat"
+  photo: "yuzu.jpg"
+
+- name: "Mochi"
+  role: "Xinpeng's cat"
+  photo: "mochi.jpg"
